@@ -1,0 +1,28 @@
+{
+  "configurations": [
+    {
+      "name": "Linux CUDA",
+      "includePath": [
+        "${workspaceFolder}/include",
+        "${workspaceFolder}/src",
+        "/usr/local/cuda/include"
+      ],
+      "browse": {
+        "path": [
+          "${workspaceFolder}/include",
+          "${workspaceFolder}/src",
+          "/usr/local/cuda/include"
+        ]
+      },
+      "defines": [
+        "__CUDACC__",
+        "__CUDART_API_VERSION=13020"
+      ],
+      "compilerPath": "/usr/bin/nvcc",
+      "cStandard": "c17",
+      "cppStandard": "c++17",
+      "intelliSenseMode": "linux-gcc-x64"
+    }
+  ],
+  "version": 4
+}
